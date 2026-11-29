@@ -1,0 +1,17 @@
+"rater_a","rater_a.1","rater_b","Freq"
+"OBS","OBS","OBS",4
+"PROC","PROC","OBS",0
+"EVID","EVID","OBS",0
+"MECH","MECH","OBS",0
+"OBS","OBS","PROC",0
+"PROC","PROC","PROC",4
+"EVID","EVID","PROC",0
+"MECH","MECH","PROC",0
+"OBS","OBS","EVID",0
+"PROC","PROC","EVID",0
+"EVID","EVID","EVID",2
+"MECH","MECH","EVID",2
+"OBS","OBS","MECH",0
+"PROC","PROC","MECH",0
+"EVID","EVID","MECH",2
+"MECH","MECH","MECH",2

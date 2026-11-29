@@ -1,0 +1,7 @@
+id,vignette,reference_code,reason
+R01,"Use the light-intensity graph to select the claim the data support. You may add a guess about why the reading fell.",EVID,"The scored product is a claim backed by data. The mechanism is optional."
+R02,"Cite the temperature readings, then draw how thermal energy moves until the two liquids reach the same temperature. Both pieces are required.",MECH,"The required causal pathway takes precedence over the supporting evidence."
+R03,"Use the magnet data to explain which claim about nail size is better supported. Describe one uncertainty in the data.",EVID,"The word explain refers to the choice of claim. No causal model is required."
+R04,"Build a labeled model that explains why the mirror fogs after the shower. Include how cooling changes the state of water.",MECH,"The prompt explicitly requires a causal sequence involving cooling and condensation."
+R05,"Using the reference card, match each pictured lunar shape to its phase and record the label.",OBS,"The product is a classification from supplied observations."
+R06,"Draft a protocol to measure soil drainage in three trays. State how you will keep the water volume constant.",PROC,"The product is a procedure with a controlled variable."

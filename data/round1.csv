@@ -1,0 +1,17 @@
+id,vignette,simulated_rater_a,simulated_rater_b
+S01,"Use the hand lens images to sort six leaf samples by whether their veins are parallel or branched.",OBS,OBS
+S02,"Listen to the three audio traces and record which has the highest pitch. Report the observation in the table.",OBS,OBS
+S03,"Record the color of each indicator strip and classify the samples as acidic, neutral, or basic using the reference card.",OBS,OBS
+S04,"Examine the three coastal rock photos and label the visible sediment layers from bottom to top.",OBS,OBS
+S05,"Write a repeatable procedure to compare how quickly equal masses of ice melt on metal and wood. Specify two controls.",PROC,PROC
+S06,"Revise a seed-germination protocol so the two light conditions receive the same volume of water each day.",PROC,PROC
+S07,"List the steps for collecting three independent counts from a square meter of schoolyard without double-counting.",PROC,PROC
+S08,"Design a fair test comparing paper helicopter fall times. Identify which variable to change and what to keep fixed.",PROC,PROC
+S09,"Use the dissolving-time table to justify whether stirring changed the result, and suggest why it might have changed.",EVID,MECH
+S10,"Decide which claim about pendulum period the measurements support. Cite two trials and explain your choice.",EVID,EVID
+S11,"Use the bird counts to choose the stronger claim about feeder visits, then add a sentence about why the birds might prefer one feeder.",EVID,MECH
+S12,"Judge whether the river-level graph supports the claim that the level rose before the storm. Identify a limit of the evidence.",EVID,EVID
+S13,"Use data from the sealed terrarium and draw how water moves among soil, air, and the glass to explain the observed droplets.",MECH,EVID
+S14,"Draw and label how energy moves from a lamp to a black surface and then into the surrounding air.",MECH,MECH
+S15,"Using the gas-volume results, build a particle-level explanation for why the plunger moves outward when the syringe warms.",MECH,EVID
+S16,"Explain an echo with a sequence diagram showing how a sound wave travels to the wall and returns to the listener.",MECH,MECH
