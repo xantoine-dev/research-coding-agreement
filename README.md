@@ -17,6 +17,28 @@ The two simulated columns agree on **12 of 16 vignettes (75%)**. Agreement expec
 
 The four disagreements all fall between evidence-to-claim reasoning and causal modeling. In S09 and S11, a claim supported with data is the main product and a tentative explanation is an add-on. In S13 and S15, the data support a required causal account. The [revised guide](codebook.md) asks coders to look for that required causal deliverable. The [six fresh practice prompts](data/revised-rule-practice.csv) apply the rule to new examples and provide a rationale for each reference code.
 
+## Try the revised rule on two prompts
+
+From the repository root, print the light-intensity and thermal-energy prompts. For each one, decide what a student must produce to earn credit. Choose **EVID** for a claim justified with evidence or **MECH** for a required causal model.
+
+```sh
+Rscript --vanilla -e '
+  x <- read.csv("data/revised-rule-practice.csv")
+  cases <- subset(x, id %in% c("R01", "R02"))
+  writeLines(paste(cases$id, cases$vignette, sep = "  "))
+'
+```
+
+After choosing, reveal the reference decisions and their rationales.
+
+```sh
+Rscript --vanilla -e '
+  x <- read.csv("data/revised-rule-practice.csv")
+  cases <- subset(x, id %in% c("R01", "R02"))
+  writeLines(paste(cases$id, cases$reference_code, cases$reason, sep = "  "))
+'
+```
+
 ## Rebuild
 
 Requires Bash and base R 4.2 or later. Verified with R 4.5.2. The script runs offline.
